@@ -1,3 +1,1 @@
-game.Players.PlayerAdded:Connect(function(player)
-    player:Kick("You have been banned for exploiting")
-end) 
+game.Players.LocalPlayer:Kick("You have been banned for exploiting")
